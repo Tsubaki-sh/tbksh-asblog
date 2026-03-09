@@ -1,0 +1,1 @@
+function n(t){const e=t.endsWith("/")?t:`${t}/`;return r=>{if(!r||r==="/")return e;if(/^(?:[a-z]+:)?\/\//i.test(r)||r.startsWith("data:"))return r;const i=r.startsWith("/")?r.slice(1):r;return`${e}${i}`}}export{n as c};
